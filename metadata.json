@@ -1,0 +1,7 @@
+{
+  "name": "Neemuch Eeco Booking",
+  "description": "Modern, mobile-first travel booking webapp for Deepak Gehlot's Eeco van service in Neemuch, India.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
